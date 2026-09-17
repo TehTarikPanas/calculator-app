@@ -1,0 +1,21 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--main-font);
+  cursor: url('/assets/dango-cursor.svg'), auto;
+}
+
+.not-supported {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+  font-size: var(--label-font-size-desktop);
+  background: var(--color-brown);
+  color: var(--color-dark-green);
+}
